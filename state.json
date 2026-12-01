@@ -398,7 +398,7 @@
     },
     "3242504": {
       "detail": "",
-      "due": "2026-11-29",
+      "due": "2026-12-04",
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3242504",
       "status": "pending",
       "summary": "Chapter 12 Homework (FIN3403)"
@@ -454,7 +454,7 @@
     },
     "3242517": {
       "detail": "",
-      "due": "2026-11-29",
+      "due": "2026-12-04",
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3242517",
       "status": "pending",
       "summary": "Chapter 13 Homework (FIN3403)"
@@ -468,7 +468,7 @@
     },
     "3242521": {
       "detail": "",
-      "due": "2026-11-29",
+      "due": "2026-12-04",
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3242521",
       "status": "pending",
       "summary": "Chapter 14 Homework (FIN3403)"
@@ -515,6 +515,13 @@
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3242530",
       "status": "pending",
       "summary": "Chapter 4 Homework (FIN3403)"
+    },
+    "3244232": {
+      "detail": "",
+      "due": "2026-12-14",
+      "link": "https://canvas.fsu.edu/courses/360962/assignments/3244232",
+      "status": "pending",
+      "summary": "Exam 3 - Off-Campus / SmarterProctoring (BUL3310)"
     },
     "3244233": {
       "ai_summary": "Take Exam 1 for BUL3310 using SmarterProctoring with one note page allowed, alone in an enclosed room.",
@@ -1323,7 +1330,8 @@
       "summary": "Exam 3 - FSU Testing Center / OAS (FIN3403)"
     },
     "3334263": {
-      "detail": "",
+      "ai_summary": "Take a 60-minute exam with a 3x5 notecard and blank Excel; no outside communication allowed.",
+      "detail": "No outside communication. A 3x5 notecard can be used as a \"cheat sheet\" as described in class. You have 60 minutes from starting the exam. You may use blank Excel.",
       "due": "2026-12-05",
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3334263",
       "status": "pending",
@@ -1336,6 +1344,34 @@
       "link": "https://canvas.fsu.edu/courses/357741/assignments/3334774",
       "status": "pending",
       "summary": "Hwk 4.1: Ch 17 (REE3043)"
+    },
+    "3349609": {
+      "detail": "",
+      "due": "2026-12-14",
+      "link": "https://canvas.fsu.edu/courses/360962/assignments/3349609",
+      "status": "pending",
+      "summary": "Exam 3 - FSU Testing Center / OAS (BUL3310)"
+    },
+    "3351927": {
+      "detail": "",
+      "due": "2026-12-10",
+      "link": "https://canvas.fsu.edu/courses/366688/assignments/3351927",
+      "status": "pending",
+      "summary": "Exam 4 - Off-Campus / SmarterProctoring (FIN3403)"
+    },
+    "3351933": {
+      "detail": "",
+      "due": "2026-12-08",
+      "link": "https://canvas.fsu.edu/courses/366688/assignments/3351933",
+      "status": "pending",
+      "summary": "Exam 4 - WCB (FIN3403)"
+    },
+    "3351937": {
+      "detail": "",
+      "due": "2026-12-11",
+      "link": "https://canvas.fsu.edu/courses/366688/assignments/3351937",
+      "status": "pending",
+      "summary": "Exam 4 - OAS (FIN3403)"
     },
     "event-assignment-override-531479": {
       "ai_summary": "Take Exam 2 using SmarterProctoring with one page of notes, alone in an enclosed room.",
