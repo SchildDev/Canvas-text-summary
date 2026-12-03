@@ -518,7 +518,7 @@
     },
     "3244232": {
       "detail": "",
-      "due": "2026-12-14",
+      "due": "2026-12-10",
       "link": "https://canvas.fsu.edu/courses/360962/assignments/3244232",
       "status": "pending",
       "summary": "Exam 3 - Off-Campus / SmarterProctoring (BUL3310)"
@@ -1295,7 +1295,7 @@
       "due": "2026-12-04",
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3311694",
       "status": "pending",
-      "summary": "Ch6 Extra Examples- Requires Respondus LockDown Browser (FIN3403)"
+      "summary": "Ch6 Extra Examples (FIN3403)"
     },
     "3319788": {
       "ai_summary": "Take a 60-minute exam at FSU Testing Center; bring a 3x5 notecard and use Excel if needed.",
@@ -1347,7 +1347,7 @@
     },
     "3349609": {
       "detail": "",
-      "due": "2026-12-14",
+      "due": "2026-12-10",
       "link": "https://canvas.fsu.edu/courses/360962/assignments/3349609",
       "status": "pending",
       "summary": "Exam 3 - FSU Testing Center / OAS (BUL3310)"
@@ -1372,6 +1372,13 @@
       "link": "https://canvas.fsu.edu/courses/366688/assignments/3351937",
       "status": "pending",
       "summary": "Exam 4 - OAS (FIN3403)"
+    },
+    "3355039": {
+      "detail": "",
+      "due": "2026-12-10",
+      "link": "https://canvas.fsu.edu/courses/360962/assignments/3355039",
+      "status": "pending",
+      "summary": "AACSB Strategy Quiz (BUL3310)"
     },
     "event-assignment-override-531479": {
       "ai_summary": "Take Exam 2 using SmarterProctoring with one page of notes, alone in an enclosed room.",
